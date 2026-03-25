@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7f3;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: #ffbfa3;
+    padding: 15px 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    gap: 20px;
+    background: #ffd6c2;
+    padding: 10px 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    flex: 1;
+    background: white;
+    border: 1px solid #ffc4a8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* TASK */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ffd6c2;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+/* META TEXT */
+.meta {
+    font-size: 12px;
+    color: gray;
+}
+
+/* INPUT */
+.input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ffc4a8;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+.btn {
+    background: #ff9e7a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.delete {
+    background: #ffe3d5;
+    color: #333;
+    border: 1px solid #ffbfa3;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    font-size: 14px;
+}

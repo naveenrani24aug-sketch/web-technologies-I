@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TaskFlow</h1>
+    <button class="btn">Logout</button>
+</header>
+
+<nav class="navbar">
+    <a href="#">Dashboard</a>
+    <a href="#">Tasks</a>
+    <a href="#">New Task</a>
+</nav>
+
+<main class="main">
+
+    <!-- TASK LIST -->
+    <section class="card">
+        <h2>Task List</h2>
+
+        <div id="taskList">
+
+            <!-- DEFAULT TASKS -->
+            <div class="task">
+                <div>
+                    <strong>study python</strong>
+                    <p class="meta">Todo • Due: 2026-03-30</p>
+                </div>
+                <button class="btn delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <div>
+                    <strong>complete assignment</strong>
+                    <p class="meta">In Progress • Due: 2026-04-01</p>
+                </div>
+                <button class="btn delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <div>
+                    <strong>repeat lecture</strong>
+                    <p class="meta">Done • Due: 2026-04-05</p>
+                </div>
+                <button class="btn delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <div>
+                    <strong>make notes</strong>
+                    <p class="meta">Todo • Due: 2026-04-07</p>
+                </div>
+                <button class="btn delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <div>
+                    <strong>make ppt</strong>
+                    <p class="meta">Done • Due: 2026-04-10</p>
+                </div>
+                <button class="btn delete">Delete</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <section class="card">
+        <h2>Create Task</h2>
+
+        <form id="taskForm">
+
+            <label>Title</label>
+            <input type="text" id="title" class="input">
+
+            <label>Description</label>
+            <textarea id="desc" class="input"></textarea>
+
+            <label>Status</label>
+            <select id="status" class="input">
+                <option>Todo</option>
+                <option>In Progress</option>
+                <option>Done</option>
+            </select>
+
+            <label>Due Date</label>
+            <input type="date" id="dueDate" class="input">
+
+            <p id="error" class="error"></p>
+
+            <button type="submit" class="btn">Create Task</button>
+
+        </form>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
